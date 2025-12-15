@@ -1,25 +1,224 @@
-<html>
-  <head>
-    <title>Who Recognises Kosovo</title>
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Who Recognizes Kosovo? | Interactive World Map</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta charset="utf-8">
+  <meta name="author" content="ionianFury">
+  <meta name="description" content="Interactive 3D globe visualization showing which countries recognize Kosovo as an independent state. Explore recognition timeline from 2008 to present.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Kosovo, Kosova, independence, recognition, international relations, map visualization, diplomacy">
+  <meta name="robots" content="index,follow">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="theme-color" content="#151E3F">
 
-    <meta charset="utf-8">
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Who Recognizes Kosovo? | Interactive World Map">
+  <meta property="og:description" content="Interactive 3D globe visualization showing which countries recognize Kosovo as an independent state. Explore recognition timeline from 2008 to present.">
+  <meta property="og:image" content="preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
 
-    <meta name="author" content="ionianFury">
-    <meta name="description" content="Static site that visualises the recognition of Kosovo as an independent country.">
-    <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no">
-    <meta name="keywords" content="Kosovo, Kosova, kosovo, kosova, independence, pavaresi">
-    <meta name="robots" content="index,follow">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Who Recognizes Kosovo? | Interactive World Map">
+  <meta name="twitter:description" content="Interactive 3D globe showing which countries recognize Kosovo. Explore the recognition timeline from 2008 to present.">
+  <meta name="twitter:image" content="preview.png">
 
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Who Recognizes Kosovo?",
+    "description": "Interactive 3D globe visualization showing which countries recognize Kosovo as an independent state",
+    "applicationCategory": "VisualizationApplication",
+    "operatingSystem": "Any",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
 
-    <!-- Twitter meta tags -->
-    <!-- Open Graph meta tags -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.min.css">
+  <!-- Critical inline styles for faster initial paint -->
+  <style>
+    body {
+      margin: 0;
+      background: #070B24;
+      overflow: hidden;
+    }
+    #map {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip link for keyboard/screen reader users -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-    <script src="https://d3js.org/d3.v7.min.js" type="text/javascript"></script>
-    <script src="./main.js" type="text/javascript"></script>
-  </head>
-  <body>
-    <h2>Hello World!</h2>
-  </body>
+  <!-- Nebula background effect -->
+  <div class="nebula-container" aria-hidden="true">
+    <div class="nebula nebula-1"></div>
+    <div class="nebula nebula-2"></div>
+    <div class="nebula nebula-3"></div>
+  </div>
+
+  <!-- Aurora effect -->
+  <div class="aurora-container" aria-hidden="true">
+    <div class="aurora-band aurora-band-1"></div>
+    <div class="aurora-band aurora-band-2"></div>
+    <div class="aurora-band aurora-band-3"></div>
+  </div>
+
+  <main id="main-content">
+    <div id="map" role="application" aria-label="Interactive 3D globe showing Kosovo recognition status by country. Use mouse to drag and rotate, scroll to zoom."></div>
+  </main>
+
+  <header class="title-container" role="banner">
+    <div class="ui-particles" id="title-particles" aria-hidden="true"></div>
+    <button class="minimize-button" onclick="toggleTitleContainer()" aria-label="Minimize statistics panel" tabindex="0">−</button>
+    <h1 class="main-title">
+      Who Recognizes Kosovo?
+      <span class="title-spark" aria-hidden="true"></span>
+      <span class="title-spark" aria-hidden="true"></span>
+      <span class="title-spark" aria-hidden="true"></span>
+    </h1>
+    <p class="subtitle">Interactive celestial map showing countries that recognize Kosovo as an independent state</p>
+    <div class="stats-container" role="region" aria-label="Recognition statistics" aria-live="polite">
+      <div class="stat-box">
+        <div class="stat-value recognizes-value" id="recognizes-count" aria-label="Countries that recognize Kosovo">--</div>
+        <div class="stat-label">Recognize</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-value not-recognizes-value" id="not-recognizes-count" aria-label="Countries that do not recognize Kosovo">--</div>
+        <div class="stat-label">Don't recognize</div>
+      </div>
+    </div>
+  </header>
+
+  <button class="restore-button" id="restore-title-btn" onclick="toggleTitleContainer()" aria-label="Restore statistics panel">+</button>
+
+  <aside class="legend-container" id="legend-container" role="complementary" aria-label="Map legend">
+    <button class="legend-minimize" onclick="toggleLegend()" aria-label="Minimize legend">−</button>
+    <div class="legend-title">Kosovo Recognition Status</div>
+    <div class="legend-item">
+      <div class="legend-color" style="background-color: #58D68D;" aria-hidden="true"></div>
+      <span>Recognizes Kosovo</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background-color: #FF7675;" aria-hidden="true"></div>
+      <span>Does not recognize</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background-color: #FFF280;" aria-hidden="true"></div>
+      <span>Hover state</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background-color: #74B9FF;" aria-hidden="true"></div>
+      <span>Selected</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-color" style="background-color: #FFC0CB; box-shadow: 0 0 5px rgba(255, 192, 203, 0.5);" aria-hidden="true"></div>
+      <span>Kosovo location</span>
+    </div>
+  </aside>
+
+  <button class="legend-restore" id="legend-restore-btn" onclick="toggleLegend()" aria-label="Show legend">?</button>
+
+  <nav class="controls-container" role="navigation" aria-label="Map controls">
+    <div class="search-container" role="search">
+      <input type="text" id="country-search" placeholder="Search for a country..." class="search-input"
+             aria-label="Search for a country"
+             aria-autocomplete="list"
+             aria-controls="search-results"
+             autocomplete="off">
+      <div id="search-results" class="search-results" role="listbox" aria-label="Search results"></div>
+    </div>
+    <div class="map-controls" role="group" aria-label="Zoom controls">
+      <button class="control-button" onclick="zoomIn()" title="Zoom in" aria-label="Zoom in">+</button>
+      <button class="control-button" onclick="zoomOut()" title="Zoom out" aria-label="Zoom out">−</button>
+      <button class="control-button" onclick="resetZoom()" title="Reset view" aria-label="Reset view">↺</button>
+    </div>
+  </nav>
+
+  <div class="tooltip" id="tooltip" role="tooltip" aria-hidden="true"></div>
+
+  <!-- Recognition Timeline -->
+  <nav class="timeline-container" id="timeline-container" role="navigation" aria-label="Recognition timeline">
+    <button class="timeline-play-btn" id="timeline-play-btn" onclick="toggleTimelinePlay()" title="Play timeline" aria-label="Play recognition timeline animation">
+      <span class="play-icon" aria-hidden="true">▶</span>
+      <span class="pause-icon" aria-hidden="true">❚❚</span>
+    </button>
+    <span class="timeline-label" id="timeline-label">Recognition Timeline</span>
+    <span class="timeline-year" id="timeline-start" aria-label="Start year">2008</span>
+    <div class="timeline-track" id="timeline-track" role="slider" aria-label="Recognition timeline" aria-valuemin="2008" aria-valuemax="2025" aria-valuenow="2008" tabindex="0">
+      <div class="timeline-progress" id="timeline-progress" aria-hidden="true"></div>
+      <div class="timeline-markers" id="timeline-markers" role="group" aria-label="Timeline year markers"></div>
+    </div>
+    <span class="timeline-year" id="timeline-end" aria-label="End year">2021</span>
+    <span class="timeline-play-counter" id="timeline-play-counter" aria-live="polite" aria-atomic="true"></span>
+  </nav>
+
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-country-name" aria-describedby="modal-recognition-status">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button class="modal-close" onclick="hideModal()" aria-label="Close country details">✕</button>
+        <div class="modal-title-row">
+          <div class="modal-title-content">
+            <div class="country-name" id="modal-country-name"></div>
+            <div class="recognition-status" id="modal-recognition-status"></div>
+          </div>
+          <div class="modal-flag-container">
+            <img class="modal-flag" src="" alt="Country flag" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+      <div class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Scripts - defer for non-blocking loading -->
+  <script defer src="https://d3js.org/d3.v7.min.js"></script>
+  <script defer src="https://d3js.org/d3-geo-projection.v4.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+  <script defer src="./main.min.js"></script>
+
+  <script>
+    // UI controls
+    function toggleTitleContainer() {
+      const container = document.querySelector('.title-container');
+      const restoreBtn = document.getElementById('restore-title-btn');
+      container.classList.toggle('minimized');
+      restoreBtn.classList.toggle('visible');
+    }
+
+    function toggleLegend() {
+      const legend = document.getElementById('legend-container');
+      const restoreBtn = document.getElementById('legend-restore-btn');
+      legend.classList.toggle('minimized');
+      restoreBtn.classList.toggle('visible');
+    }
+
+    function zoomIn() {
+      window.dispatchEvent(new CustomEvent('map:zoomIn'));
+    }
+
+    function zoomOut() {
+      window.dispatchEvent(new CustomEvent('map:zoomOut'));
+    }
+
+    function resetZoom() {
+      window.dispatchEvent(new CustomEvent('map:reset'));
+    }
+  </script>
+</body>
 </html>

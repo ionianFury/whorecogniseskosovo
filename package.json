@@ -1,0 +1,29 @@
+{
+  "name": "whorecogniseskosovo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "minify:js": "terser main.js -c -m -o main.min.js",
+    "minify:css": "postcss styles.css -o styles.min.css",
+    "build": "npm run minify:js && npm run minify:css",
+    "serve": "python3 -m http.server 8000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github-ionianFury:ionianFury/whorecogniseskosovo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "playwright": "^1.57.0"
+  },
+  "devDependencies": {
+    "cssnano": "^7.1.2",
+    "postcss-cli": "^11.0.1",
+    "terser": "^5.44.1"
+  }
+}

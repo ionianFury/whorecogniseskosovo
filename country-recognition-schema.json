@@ -1,0 +1,43 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Country Recognition Schema",
+  "type": "object",
+  "patternProperties": {
+    "^[A-Z].*": {
+      "type": "object",
+      "properties": {
+        "country_code": {
+          "type": "string",
+          "description": "ISO 3166-1 alpha-2 country code"
+        },
+        "member_of": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": ["OIC", "UN", "NATO", "EU", "G20"]
+          }
+        },
+        "recognitions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "date_of_recognition": {
+                "type": "string",
+                "format": "date"
+              },
+              "does_recognise": {
+                "type": "boolean"
+              },
+              "nth_country_to_recognize": {
+                "type": "string"
+              }
+            },
+            "required": ["date_of_recognition", "does_recognise"]
+          }
+        }
+      },
+      "required": ["country_code", "member_of", "recognitions"]
+    }
+  }
+}

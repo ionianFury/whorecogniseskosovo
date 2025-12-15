@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build artifacts (keep source, minified files are committed for deployment)
+# main.min.js and styles.min.css are NOT ignored - needed for production
+
+# Test artifacts
+test-results/
+test-screenshots/
+lighthouse-report*.json
+
+# Editor/IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.old
+*.origin
+
+# Other tools
+.aider*
