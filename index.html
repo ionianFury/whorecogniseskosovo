@@ -62,6 +62,32 @@
   </style>
 </head>
 <body>
+  <!-- Welcome overlay -->
+  <div class="welcome-overlay" id="welcome-overlay" role="dialog" aria-modal="true" aria-labelledby="welcome-title">
+    <div class="welcome-content">
+      <h2 class="welcome-title" id="welcome-title">Who Recognizes Kosovo?</h2>
+      <p class="welcome-description">
+        An interactive 3D globe visualization tracking international recognition of Kosovo's independence since 2008.
+      </p>
+      <a class="wikipedia-link" href="https://en.wikipedia.org/wiki/Kosovo" target="_blank" rel="noopener noreferrer">Learn more on Wikipedia</a>
+      <p class="welcome-description">
+        Drag to explore, click countries for details, or use the timeline to see recognition history unfold.
+      </p>
+      <div class="welcome-source">
+        <span>Data source:</span>
+        <a href="https://mfa-ks.net/lista-e-njohjeve" target="_blank" rel="noopener noreferrer">
+          Ministry of Foreign Affairs of Kosovo
+        </a>
+      </div>
+      <div class="welcome-opensource">
+        This project is open source. Contributions and corrections are welcome. Data may be partial or inaccurate; use at your own risk.
+      </div>
+      <button class="welcome-button" onclick="dismissWelcome()">
+        Explore the Independence
+      </button>
+    </div>
+  </div>
+
   <!-- Skip link for keyboard/screen reader users -->
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -92,7 +118,8 @@
       <span class="title-spark" aria-hidden="true"></span>
       <span class="title-spark" aria-hidden="true"></span>
     </h1>
-    <p class="subtitle">Interactive celestial map showing countries that recognize Kosovo as an independent state</p>
+    <p class="subtitle-intro">Kosovo (Kosova) is a young, vibrant country in the heart of the Balkans, rich in history and culture. <a href="https://en.wikipedia.org/wiki/Kosovo" target="_blank" rel="noopener noreferrer">Learn more →</a></p>
+    <p class="subtitle">Interactive map showing countries that recognize Kosovo's independence</p>
     <div class="stats-container" role="region" aria-label="Recognition statistics" aria-live="polite">
       <div class="stat-box">
         <div class="stat-value recognizes-value" id="recognizes-count" aria-label="Countries that recognize Kosovo">--</div>
@@ -109,7 +136,7 @@
 
   <aside class="legend-container" id="legend-container" role="complementary" aria-label="Map legend">
     <button class="legend-minimize" onclick="toggleLegend()" aria-label="Minimize legend">−</button>
-    <div class="legend-title">Kosovo Recognition Status</div>
+    <div class="legend-title">Legend</div>
     <div class="legend-item">
       <div class="legend-color" style="background-color: #58D68D;" aria-hidden="true"></div>
       <span>Recognizes Kosovo</span>
@@ -124,11 +151,7 @@
     </div>
     <div class="legend-item">
       <div class="legend-color" style="background-color: #74B9FF;" aria-hidden="true"></div>
-      <span>Selected</span>
-    </div>
-    <div class="legend-item">
-      <div class="legend-color" style="background-color: #FFC0CB; box-shadow: 0 0 5px rgba(255, 192, 203, 0.5);" aria-hidden="true"></div>
-      <span>Kosovo location</span>
+      <span>Selected country</span>
     </div>
   </aside>
 
@@ -193,6 +216,17 @@
   <script defer src="./main.min.js"></script>
 
   <script>
+    // Welcome overlay dismiss
+    function dismissWelcome() {
+      const overlay = document.getElementById('welcome-overlay');
+      if (overlay && !overlay.classList.contains('hidden')) {
+        overlay.classList.add('hidden');
+        // Remove from DOM after animation
+        setTimeout(() => overlay.remove(), 400);
+      }
+    }
+
+
     // UI controls
     function toggleTitleContainer() {
       const container = document.querySelector('.title-container');

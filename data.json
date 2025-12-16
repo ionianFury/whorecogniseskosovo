@@ -365,7 +365,8 @@
     "country_code": "EG",
     "member_of": [
       "OIC",
-      "UN"
+      "UN",
+      "BRICS"
     ],
     "recognitions": [
       {
@@ -1237,6 +1238,7 @@
   "Sierra Leone": {
     "country_code": "SL",
     "member_of": [
+      "OIC",
       "UN"
     ],
     "recognitions": [
@@ -1400,6 +1402,7 @@
   "Togo": {
     "country_code": "TG",
     "member_of": [
+      "OIC",
       "UN"
     ],
     "recognitions": [
@@ -1456,7 +1459,8 @@
     "country_code": "AE",
     "member_of": [
       "OIC",
-      "UN"
+      "UN",
+      "BRICS"
     ],
     "recognitions": [
       {
@@ -1524,7 +1528,8 @@
     ]
   },
   "Comoros": {
-    "member_of": [],
+    "country_code": "KM",
+    "member_of": ["OIC", "UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1534,7 +1539,8 @@
     ]
   },
   "Central African Republic": {
-    "member_of": [],
+    "country_code": "CF",
+    "member_of": ["UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1544,7 +1550,8 @@
     ]
   },
   "Sao Tome and Principe": {
-    "member_of": [],
+    "country_code": "ST",
+    "member_of": ["UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1554,7 +1561,8 @@
     ]
   },
   "Papua New Guinea": {
-    "member_of": [],
+    "country_code": "PG",
+    "member_of": ["UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1564,7 +1572,8 @@
     ]
   },
   "Grenada": {
-    "member_of": [],
+    "country_code": "GD",
+    "member_of": ["UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1574,6 +1583,7 @@
     ]
   },
   "Cook Islands": {
+    "country_code": "CK",
     "member_of": [],
     "recognitions": [
       {
@@ -1584,6 +1594,7 @@
     ]
   },
   "Niue": {
+    "country_code": "NU",
     "member_of": [],
     "recognitions": [
       {
@@ -1594,7 +1605,8 @@
     ]
   },
   "Kenya": {
-    "member_of": [],
+    "country_code": "KE",
+    "member_of": ["UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1604,7 +1616,8 @@
     ]
   },
   "Sudan": {
-    "member_of": [],
+    "country_code": "SD",
+    "member_of": ["OIC", "UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1614,7 +1627,8 @@
     ]
   },
   "Syria": {
-    "member_of": [],
+    "country_code": "SY",
+    "member_of": ["OIC", "UN"],
     "recognitions": [
       {
         "does_recognise": true,
@@ -1622,5 +1636,330 @@
         "nth_country_to_recognize": 120
       }
     ]
+  },
+  "Russia": {
+    "country_code": "RU",
+    "member_of": ["G20", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "China": {
+    "country_code": "CN",
+    "member_of": ["G20", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "India": {
+    "country_code": "IN",
+    "member_of": ["G20", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Brazil": {
+    "country_code": "BR",
+    "member_of": ["G20", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Mexico": {
+    "country_code": "MX",
+    "member_of": ["G20", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Argentina": {
+    "country_code": "AR",
+    "member_of": ["G20", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "South Africa": {
+    "country_code": "ZA",
+    "member_of": ["G20", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Indonesia": {
+    "country_code": "ID",
+    "member_of": ["G20", "OIC", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Spain": {
+    "country_code": "ES",
+    "member_of": ["EU", "NATO", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Greece": {
+    "country_code": "GR",
+    "member_of": ["EU", "NATO", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Cyprus": {
+    "country_code": "CY",
+    "member_of": ["EU", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Romania": {
+    "country_code": "RO",
+    "member_of": ["EU", "NATO", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Slovakia": {
+    "country_code": "SK",
+    "member_of": ["EU", "NATO", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Serbia": {
+    "country_code": "RS",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Bosnia and Herzegovina": {
+    "country_code": "BA",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Ukraine": {
+    "country_code": "UA",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Belarus": {
+    "country_code": "BY",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Georgia": {
+    "country_code": "GE",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Armenia": {
+    "country_code": "AM",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Azerbaijan": {
+    "country_code": "AZ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Kazakhstan": {
+    "country_code": "KZ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Uzbekistan": {
+    "country_code": "UZ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Turkmenistan": {
+    "country_code": "TM",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Kyrgyzstan": {
+    "country_code": "KG",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Tajikistan": {
+    "country_code": "TJ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Iran": {
+    "country_code": "IR",
+    "member_of": ["OIC", "UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Iraq": {
+    "country_code": "IQ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Lebanon": {
+    "country_code": "LB",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Morocco": {
+    "country_code": "MA",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Algeria": {
+    "country_code": "DZ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Tunisia": {
+    "country_code": "TN",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Nigeria": {
+    "country_code": "NG",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Cameroon": {
+    "country_code": "CM",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Uganda": {
+    "country_code": "UG",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Mozambique": {
+    "country_code": "MZ",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Ethiopia": {
+    "country_code": "ET",
+    "member_of": ["UN", "BRICS"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "South Sudan": {
+    "country_code": "SS",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Democratic Republic of the Congo": {
+    "country_code": "CD",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Angola": {
+    "country_code": "AO",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Zimbabwe": {
+    "country_code": "ZW",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Zambia": {
+    "country_code": "ZM",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Botswana": {
+    "country_code": "BW",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Namibia": {
+    "country_code": "NA",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Vietnam": {
+    "country_code": "VN",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "North Korea": {
+    "country_code": "KP",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Laos": {
+    "country_code": "LA",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Cambodia": {
+    "country_code": "KH",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Myanmar": {
+    "country_code": "MM",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Nepal": {
+    "country_code": "NP",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Sri Lanka": {
+    "country_code": "LK",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Philippines": {
+    "country_code": "PH",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Cuba": {
+    "country_code": "CU",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Venezuela": {
+    "country_code": "VE",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Bolivia": {
+    "country_code": "BO",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Nicaragua": {
+    "country_code": "NI",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Ecuador": {
+    "country_code": "EC",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Paraguay": {
+    "country_code": "PY",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Uruguay": {
+    "country_code": "UY",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Chile": {
+    "country_code": "CL",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Jamaica": {
+    "country_code": "JM",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Trinidad and Tobago": {
+    "country_code": "TT",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Guatemala": {
+    "country_code": "GT",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Mongolia": {
+    "country_code": "MN",
+    "member_of": ["UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Mali": {
+    "country_code": "ML",
+    "member_of": ["OIC", "UN"],
+    "recognitions": [{ "does_recognise": false }]
+  },
+  "Palestine": {
+    "country_code": "PS",
+    "member_of": ["OIC"],
+    "recognitions": [{ "does_recognise": false }]
   }
 }

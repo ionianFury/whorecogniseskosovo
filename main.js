@@ -885,10 +885,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
   // Create a group for all map elements
   const g = svg.append("g");
+  const overlayGroup = svg.append("g").attr("class", "overlay-group"); // Always on top
 
   // Set up projection - Use Orthographic for a globe view
   const projection = d3.geoOrthographic()
-    .scale(Math.min(width, height) / 2.5)
+    .scale(Math.min(width, height) / 3.2)
     .translate([width / 2, height / 2])
     .precision(0.1)
     .rotate([0, -20, 0]); // Initial rotation to show Kosovo region
@@ -916,6 +917,7 @@ document.addEventListener("DOMContentLoaded", function() {
   let countryPaths = null;
   let countryBorders = null;
   let countryHighlights = null;
+  let kosovoIndicator = null;
 
   const baseRotationSpeedDegPerSec = 2.5;
   const autoRotationDelayMs = 6000;
@@ -923,6 +925,35 @@ document.addEventListener("DOMContentLoaded", function() {
   const inertiaMinSpeed = 0.008;    // Lower = continues longer (was 0.05)
   const rotationSensitivity = 0.25;
   let dragVelocityY = 0;            // Track vertical velocity too
+
+  function updateKosovoIndicator() {
+    if (!kosovoIndicator) return;
+
+    const visible = isPointVisible(kosovoCoords);
+    const projected = projection(kosovoCoords);
+
+    if (visible && projected) {
+      const beamHeight = 70 / Math.sqrt(currentZoom); // Scale with zoom
+      const labelY = -beamHeight - 10;
+
+      kosovoIndicator
+        .attr("transform", `translate(${projected[0]}, ${projected[1]})`)
+        .style("opacity", 1);
+
+      // Update all beam lines
+      kosovoIndicator.selectAll(".kosovo-indicator-beam, .kosovo-indicator-beam-glow, .kosovo-indicator-beam-core")
+        .attr("y1", -6)
+        .attr("y2", -beamHeight);
+
+      kosovoIndicator.select(".kosovo-indicator-label")
+        .attr("y", labelY);
+
+      // Always raise to top after positioning
+      kosovoIndicator.raise();
+    } else {
+      kosovoIndicator.style("opacity", 0);
+    }
+  }
 
   function redrawGlobePaths() {
     if (sphere) sphere.attr("d", path);
@@ -933,6 +964,8 @@ document.addEventListener("DOMContentLoaded", function() {
     if (countryHighlights) countryHighlights.attr("d", path);
     // Update connection lines to follow globe rotation/zoom
     updateConnectionLines();
+    // Update Kosovo location indicator
+    updateKosovoIndicator();
   }
 
   function applyRotation() {
@@ -1217,10 +1250,12 @@ document.addEventListener("DOMContentLoaded", function() {
 
   svg.call(dragBehavior);
 
-  // Define zoom behavior used for country focus
+  // Define zoom behavior used for country focus and programmatic zoom
   const zoomBehavior = d3.zoom()
     .scaleExtent([0.85, 4])
     .on("zoom", (event) => {
+      // Only update if triggered programmatically (not by wheel - we handle that separately)
+      if (event.sourceEvent && event.sourceEvent.type === "wheel") return;
       currentZoom = event.transform.k;
       const baseScale = baseProjectionScale || projection.scale();
       projection.scale(baseScale * currentZoom);
@@ -1229,6 +1264,22 @@ document.addEventListener("DOMContentLoaded", function() {
     });
 
   svg.call(zoomBehavior);
+
+  // Direct wheel handler for smoother, synchronized zoom
+  svg.on("wheel.zoom", function(event) {
+    event.preventDefault();
+    const delta = -event.deltaY * 0.001;
+    const newZoom = Math.max(0.85, Math.min(4, currentZoom * (1 + delta)));
+    if (newZoom !== currentZoom) {
+      currentZoom = newZoom;
+      const baseScale = baseProjectionScale || projection.scale();
+      projection.scale(baseScale * currentZoom);
+      redrawGlobePaths();
+      applyStrokeScaling(currentZoom);
+      // Keep d3.zoom in sync for programmatic operations
+      svg.call(zoomBehavior.transform, d3.zoomIdentity.scale(currentZoom));
+    }
+  }, { passive: false });
 
     // Enhanced reset view with smooth return to auto-rotation
   function reset() {
@@ -1908,8 +1959,11 @@ document.addEventListener("DOMContentLoaded", function() {
           .attr("stroke-opacity", 1);
 
         // Create connection line for selected country (if it recognizes Kosovo)
+        // Otherwise remove any existing connection lines
         if (d.properties.does_recognise && d.properties.name !== "Kosovo") {
           createConnectionLine(d);
+        } else {
+          svg.selectAll('.connection-line').remove();
         }
 
         // First show the modal for immediate feedback
@@ -1926,8 +1980,8 @@ document.addEventListener("DOMContentLoaded", function() {
         if (selectedCountry === d) return;
 
         // Track hovered country for connection line updates during rotation
-        // (but not if timeline selection is active - those lines take priority)
-        if (!timelineSelection) {
+        // (but not if timeline selection is active or country is selected - those take priority)
+        if (!timelineSelection && !selectedCountry) {
           hoveredCountry = d;
         }
 
@@ -1938,8 +1992,8 @@ document.addEventListener("DOMContentLoaded", function() {
           .raise(); // Bring to front
 
         // Create connection line to Kosovo for recognizing countries
-        // Skip if timeline selection is active (preserve those lines)
-        if (!timelineSelection && d.properties.does_recognise && d.properties.name !== "Kosovo") {
+        // Skip if timeline selection is active or a country is already selected
+        if (!timelineSelection && !selectedCountry && d.properties.does_recognise && d.properties.name !== "Kosovo") {
           createConnectionLine(d);
         }
 
@@ -1976,6 +2030,89 @@ document.addEventListener("DOMContentLoaded", function() {
 
         hideTooltip();
       });
+
+    // Create Kosovo location indicator (beacon style)
+    // Using overlayGroup ensures it's always rendered on top of countries
+    kosovoIndicator = overlayGroup.append("g")
+      .attr("class", "kosovo-indicator")
+      .style("pointer-events", "none")
+      .style("opacity", 0);
+
+    // Expanding ring at base (radar pulse effect)
+    kosovoIndicator.append("circle")
+      .attr("class", "kosovo-indicator-ring")
+      .attr("cx", 0)
+      .attr("cy", 0)
+      .attr("r", 6)
+      .attr("fill", "none")
+      .attr("stroke", "#74B9FF")
+      .attr("stroke-width", 2);
+
+    // Outer glow beam (wide, faint)
+    kosovoIndicator.append("line")
+      .attr("class", "kosovo-indicator-beam-glow")
+      .attr("x1", 0)
+      .attr("y1", -6)
+      .attr("x2", 0)
+      .attr("y2", -70)
+      .attr("stroke", "#74B9FF")
+      .attr("stroke-width", 8)
+      .attr("stroke-linecap", "round")
+      .attr("opacity", 0.3);
+
+    // Main beam (bright core)
+    kosovoIndicator.append("line")
+      .attr("class", "kosovo-indicator-beam")
+      .attr("x1", 0)
+      .attr("y1", -6)
+      .attr("x2", 0)
+      .attr("y2", -70)
+      .attr("stroke", "#74B9FF")
+      .attr("stroke-width", 4)
+      .attr("stroke-linecap", "round");
+
+    // Inner bright core
+    kosovoIndicator.append("line")
+      .attr("class", "kosovo-indicator-beam-core")
+      .attr("x1", 0)
+      .attr("y1", -6)
+      .attr("x2", 0)
+      .attr("y2", -70)
+      .attr("stroke", "#fff")
+      .attr("stroke-width", 1.5)
+      .attr("stroke-linecap", "round")
+      .attr("opacity", 0.8);
+
+    // Glowing dot at base
+    kosovoIndicator.append("circle")
+      .attr("class", "kosovo-indicator-dot")
+      .attr("cx", 0)
+      .attr("cy", 0)
+      .attr("r", 7)
+      .attr("fill", "#74B9FF");
+
+    // Bright center of dot
+    kosovoIndicator.append("circle")
+      .attr("class", "kosovo-indicator-dot-center")
+      .attr("cx", 0)
+      .attr("cy", 0)
+      .attr("r", 3)
+      .attr("fill", "#fff");
+
+    // Label
+    kosovoIndicator.append("text")
+      .attr("class", "kosovo-indicator-label")
+      .attr("x", 0)
+      .attr("y", -80)
+      .attr("text-anchor", "middle")
+      .attr("fill", "#fff")
+      .attr("font-size", "14px")
+      .attr("font-weight", "700")
+      .attr("font-family", "Inter, sans-serif")
+      .text("Kosovo");
+
+    // Initial update
+    updateKosovoIndicator();
 
     // Skip country entrance animation for better performance
   }
@@ -2156,9 +2293,11 @@ document.addEventListener("DOMContentLoaded", function() {
     modal.querySelector(".recognition-status").textContent =
       countryData.properties.does_recognise ? 'Recognizes Kosovo' : 'Does not recognize Kosovo';
 
-    // Set flag
-    modal.querySelector(".modal-flag").src = flagUrl;
-    modal.querySelector(".modal-flag").alt = `${countryData.properties.name} flag`;
+    // Set flag (reset display in case previous flag had error)
+    const flagImg = modal.querySelector(".modal-flag");
+    flagImg.style.display = "";
+    flagImg.src = flagUrl;
+    flagImg.alt = `${countryData.properties.name} flag`;
 
     // Set modal body content
     modal.querySelector(".modal-body").innerHTML = `
@@ -2372,7 +2511,7 @@ document.addEventListener("DOMContentLoaded", function() {
        .attr('viewBox', `0 0 ${newWidth} ${newHeight}`);
 
     // Update projection
-    baseProjectionScale = Math.min(newWidth, newHeight) / 2.5;
+    baseProjectionScale = Math.min(newWidth, newHeight) / 3.2;
     const baseScale = baseProjectionScale || projection.scale();
     projection
       .translate([newWidth / 2, newHeight / 2])
