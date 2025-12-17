@@ -1660,6 +1660,15 @@ document.addEventListener("DOMContentLoaded", function() {
           d.properties.name = nameById[d.id] || `Unknown (${d.id})`;
         }
 
+        // Normalize country names to match data.json
+        const nameNormalization = {
+          'Macedonia': 'North Macedonia',
+          'Czechia': 'Czech Republic'
+        };
+        if (nameNormalization[d.properties.name]) {
+          d.properties.name = nameNormalization[d.properties.name];
+        }
+
         // Direct approach using country name to ISO code mapping
         const countryNameToCode = {
           'Afghanistan': 'af', 'Albania': 'al', 'Algeria': 'dz', 'Angola': 'ao', 'Argentina': 'ar',
@@ -1669,7 +1678,7 @@ document.addEventListener("DOMContentLoaded", function() {
           'Brazil': 'br', 'Brunei': 'bn', 'Bulgaria': 'bg', 'Burkina Faso': 'bf', 'Burundi': 'bi',
           'Cambodia': 'kh', 'Cameroon': 'cm', 'Canada': 'ca', 'Central African Rep.': 'cf', 'Chad': 'td',
           'Chile': 'cl', 'China': 'cn', 'Colombia': 'co', 'Congo': 'cg', 'Costa Rica': 'cr',
-          'Croatia': 'hr', 'Cuba': 'cu', 'Cyprus': 'cy', 'Czechia': 'cz', 'Dem. Rep. Congo': 'cd',
+          'Croatia': 'hr', 'Cuba': 'cu', 'Cyprus': 'cy', 'Czech Republic': 'cz', 'Dem. Rep. Congo': 'cd',
           'Denmark': 'dk', 'Djibouti': 'dj', 'Dominican Rep.': 'do', 'Ecuador': 'ec', 'Egypt': 'eg',
           'El Salvador': 'sv', 'Equatorial Guinea': 'gq', 'Eritrea': 'er', 'Estonia': 'ee',
           'Ethiopia': 'et', 'Fiji': 'fj', 'Finland': 'fi', 'France': 'fr', 'Gabon': 'ga',
@@ -1680,7 +1689,7 @@ document.addEventListener("DOMContentLoaded", function() {
           'Italy': 'it', 'Ivory Coast': 'ci', 'Jamaica': 'jm', 'Japan': 'jp', 'Jordan': 'jo',
           'Kazakhstan': 'kz', 'Kenya': 'ke', 'Kosovo': 'xk', 'Kuwait': 'kw', 'Kyrgyzstan': 'kg',
           'Laos': 'la', 'Latvia': 'lv', 'Lebanon': 'lb', 'Lesotho': 'ls', 'Liberia': 'lr',
-          'Libya': 'ly', 'Lithuania': 'lt', 'Luxembourg': 'lu', 'Macedonia': 'mk', 'Madagascar': 'mg',
+          'Libya': 'ly', 'Lithuania': 'lt', 'Luxembourg': 'lu', 'North Macedonia': 'mk', 'Madagascar': 'mg',
           'Malawi': 'mw', 'Malaysia': 'my', 'Mali': 'ml', 'Mauritania': 'mr', 'Mexico': 'mx',
           'Moldova': 'md', 'Mongolia': 'mn', 'Montenegro': 'me', 'Morocco': 'ma', 'Mozambique': 'mz',
           'Myanmar': 'mm', 'Namibia': 'na', 'Nepal': 'np', 'Netherlands': 'nl', 'New Zealand': 'nz',
