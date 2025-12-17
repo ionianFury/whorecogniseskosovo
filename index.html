@@ -158,6 +158,7 @@
   <button class="legend-restore" id="legend-restore-btn" onclick="toggleLegend()" aria-label="Show legend">?</button>
 
   <nav class="controls-container" role="navigation" aria-label="Map controls">
+    <button class="search-toggle" id="search-toggle-btn" onclick="toggleMobileSearch()" aria-label="Search for a country">🔍</button>
     <div class="search-container" role="search">
       <input type="text" id="country-search" placeholder="Search for a country..." class="search-input"
              aria-label="Search for a country"
@@ -240,6 +241,34 @@
       const restoreBtn = document.getElementById('legend-restore-btn');
       legend.classList.toggle('minimized');
       restoreBtn.classList.toggle('visible');
+    }
+
+    function toggleMobileSearch() {
+      const searchContainer = document.querySelector('.search-container');
+      const searchToggle = document.getElementById('search-toggle-btn');
+      const isExpanding = !searchContainer.classList.contains('mobile-expanded');
+
+      searchContainer.classList.toggle('mobile-expanded');
+      searchToggle.classList.toggle('active');
+
+      if (isExpanding) {
+        document.getElementById('country-search').focus();
+        // Add click-outside listener
+        setTimeout(() => {
+          document.addEventListener('click', closeMobileSearchOnClickOutside);
+        }, 10);
+      }
+    }
+
+    function closeMobileSearchOnClickOutside(e) {
+      const searchContainer = document.querySelector('.search-container');
+      const searchToggle = document.getElementById('search-toggle-btn');
+
+      if (!searchContainer.contains(e.target) && e.target !== searchToggle) {
+        searchContainer.classList.remove('mobile-expanded');
+        searchToggle.classList.remove('active');
+        document.removeEventListener('click', closeMobileSearchOnClickOutside);
+      }
     }
 
     function zoomIn() {

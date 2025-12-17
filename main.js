@@ -561,7 +561,11 @@ document.addEventListener("DOMContentLoaded", function() {
   function updateHiddenCountriesIndicator(visibleCount, hiddenCountries) {
     let indicator = document.getElementById('hidden-countries-indicator');
 
-    if (hiddenCountries.length === 0) {
+    // Hide indicator if modal is open or no hidden countries
+    const modal = document.querySelector('.modal');
+    const isModalOpen = modal && modal.classList.contains('show');
+
+    if (hiddenCountries.length === 0 || isModalOpen) {
       if (indicator) indicator.style.display = 'none';
       return;
     }
@@ -2323,6 +2327,10 @@ document.addEventListener("DOMContentLoaded", function() {
     // Show the modal with a nice animation
     modal.classList.add("show");
 
+    // Hide the rotation indicator when modal is open
+    const indicator = document.getElementById('hidden-countries-indicator');
+    if (indicator) indicator.style.display = 'none';
+
     // Highlight the timeline marker for this country's recognition year
     highlightTimelineMarker(countryData.properties.date_of_recognition);
   }
@@ -2513,11 +2521,27 @@ document.addEventListener("DOMContentLoaded", function() {
   const handleResize = throttle(function() {
     const newWidth = window.innerWidth;
     const newHeight = window.innerHeight;
+    const oldWidth = parseFloat(svg.attr('width')) || width;
+    const oldHeight = parseFloat(svg.attr('height')) || height;
 
     // Update SVG dimensions
     svg.attr('width', newWidth)
        .attr('height', newHeight)
        .attr('viewBox', `0 0 ${newWidth} ${newHeight}`);
+
+    // Update background rect
+    svg.select('rect').attr('width', newWidth).attr('height', newHeight);
+
+    // Scale star positions proportionally
+    svg.selectAll('.star')
+      .attr('cx', function() {
+        const oldX = parseFloat(d3.select(this).attr('cx'));
+        return (oldX / oldWidth) * newWidth;
+      })
+      .attr('cy', function() {
+        const oldY = parseFloat(d3.select(this).attr('cy'));
+        return (oldY / oldHeight) * newHeight;
+      });
 
     // Update projection
     baseProjectionScale = Math.min(newWidth, newHeight) / 3.2;
