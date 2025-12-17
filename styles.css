@@ -2158,7 +2158,7 @@
 
       .search-input {
         padding: 12px 16px;
-        font-size: 14px;
+        font-size: 16px; /* 16px prevents iOS auto-zoom on focus */
         width: 100%;
       }
 
