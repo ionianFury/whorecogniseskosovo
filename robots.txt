@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://whorecognizeskosovo.com/sitemap.xml
+Sitemap: https://whorecognizeskosovo.org/sitemap.xml
