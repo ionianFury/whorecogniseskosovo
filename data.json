@@ -28,6 +28,18 @@
       }
     ]
   },
+  "Algeria": {
+    "country_code": "DZ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Andorra": {
     "country_code": "AD",
     "member_of": [
@@ -41,6 +53,17 @@
       }
     ]
   },
+  "Angola": {
+    "country_code": "AO",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Antigua and Barbuda": {
     "country_code": "AG",
     "member_of": [
@@ -51,6 +74,29 @@
         "does_recognise": true,
         "date_of_recognition": "2015-05-19",
         "nth_country_to_recognize": 110
+      }
+    ]
+  },
+  "Argentina": {
+    "country_code": "AR",
+    "member_of": [
+      "G20",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Armenia": {
+    "country_code": "AM",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -79,6 +125,18 @@
         "does_recognise": true,
         "date_of_recognition": "2008-02-28",
         "nth_country_to_recognize": 20
+      }
+    ]
+  },
+  "Azerbaijan": {
+    "country_code": "AZ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -136,6 +194,17 @@
       }
     ]
   },
+  "Belarus": {
+    "country_code": "BY",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Belgium": {
     "country_code": "BE",
     "member_of": [
@@ -175,6 +244,63 @@
         "does_recognise": true,
         "date_of_recognition": "2011-08-18",
         "nth_country_to_recognize": 80
+      }
+    ]
+  },
+  "Bhutan": {
+    "country_code": "BT",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Bolivia": {
+    "country_code": "BO",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Bosnia and Herzegovina": {
+    "country_code": "BA",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Botswana": {
+    "country_code": "BW",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Brazil": {
+    "country_code": "BR",
+    "member_of": [
+      "G20",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -234,6 +360,29 @@
       }
     ]
   },
+  "Cambodia": {
+    "country_code": "KH",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Cameroon": {
+    "country_code": "CM",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Canada": {
     "country_code": "CA",
     "member_of": [
@@ -246,6 +395,30 @@
         "does_recognise": true,
         "date_of_recognition": "2008-03-18",
         "nth_country_to_recognize": 28
+      }
+    ]
+  },
+  "Cape Verde": {
+    "country_code": "CV",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Central African Republic": {
+    "country_code": "CF",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2011-07-22",
+        "nth_country_to_recognize": 77
       }
     ]
   },
@@ -263,6 +436,30 @@
       }
     ]
   },
+  "Chile": {
+    "country_code": "CL",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "China": {
+    "country_code": "CN",
+    "member_of": [
+      "G20",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Colombia": {
     "country_code": "CO",
     "member_of": [
@@ -273,6 +470,31 @@
         "does_recognise": true,
         "date_of_recognition": "2008-08-04",
         "nth_country_to_recognize": 44
+      }
+    ]
+  },
+  "Comoros": {
+    "country_code": "KM",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2009-05-14",
+        "nth_country_to_recognize": 59
+      }
+    ]
+  },
+  "Cook Islands": {
+    "country_code": "CK",
+    "member_of": [],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2015-05-18",
+        "nth_country_to_recognize": 109
       }
     ]
   },
@@ -304,6 +526,29 @@
       }
     ]
   },
+  "Cuba": {
+    "country_code": "CU",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Cyprus": {
+    "country_code": "CY",
+    "member_of": [
+      "EU",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Czech Republic": {
     "country_code": "CZ",
     "member_of": [
@@ -316,6 +561,17 @@
         "does_recognise": true,
         "date_of_recognition": "2008-05-21",
         "nth_country_to_recognize": 41
+      }
+    ]
+  },
+  "Democratic Republic of the Congo": {
+    "country_code": "CD",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -374,6 +630,17 @@
       }
     ]
   },
+  "Ecuador": {
+    "country_code": "EC",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Egypt": {
     "country_code": "EG",
     "member_of": [
@@ -402,6 +669,28 @@
       }
     ]
   },
+  "Equatorial Guinea": {
+    "country_code": "GQ",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Eritrea": {
+    "country_code": "ER",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Estonia": {
     "country_code": "EE",
     "member_of": [
@@ -427,6 +716,18 @@
         "does_recognise": true,
         "date_of_recognition": "2010-04-12",
         "nth_country_to_recognize": 66
+      }
+    ]
+  },
+  "Ethiopia": {
+    "country_code": "ET",
+    "member_of": [
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -515,6 +816,17 @@
       }
     ]
   },
+  "Georgia": {
+    "country_code": "GE",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Germany": {
     "country_code": "DE",
     "member_of": [
@@ -541,6 +853,43 @@
         "does_recognise": true,
         "date_of_recognition": "2012-01-23",
         "nth_country_to_recognize": 85
+      }
+    ]
+  },
+  "Greece": {
+    "country_code": "GR",
+    "member_of": [
+      "EU",
+      "NATO",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Grenada": {
+    "country_code": "GD",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2013-09-25",
+        "nth_country_to_recognize": 103
+      }
+    ]
+  },
+  "Guatemala": {
+    "country_code": "GT",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -641,6 +990,58 @@
       }
     ]
   },
+  "India": {
+    "country_code": "IN",
+    "member_of": [
+      "G20",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Indonesia": {
+    "country_code": "ID",
+    "member_of": [
+      "G20",
+      "OIC",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Iran": {
+    "country_code": "IR",
+    "member_of": [
+      "OIC",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Iraq": {
+    "country_code": "IQ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Ireland": {
     "country_code": "IE",
     "member_of": [
@@ -698,6 +1099,17 @@
       }
     ]
   },
+  "Jamaica": {
+    "country_code": "JM",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Japan": {
     "country_code": "JP",
     "member_of": [
@@ -723,6 +1135,31 @@
         "does_recognise": true,
         "date_of_recognition": "2009-07-17",
         "nth_country_to_recognize": 62
+      }
+    ]
+  },
+  "Kazakhstan": {
+    "country_code": "KZ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Kenya": {
+    "country_code": "KE",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2025-03-26",
+        "nth_country_to_recognize": 118
       }
     ]
   },
@@ -753,6 +1190,29 @@
       }
     ]
   },
+  "Kyrgyzstan": {
+    "country_code": "KG",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Laos": {
+    "country_code": "LA",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Latvia": {
     "country_code": "LV",
     "member_of": [
@@ -765,6 +1225,18 @@
         "does_recognise": true,
         "date_of_recognition": "2008-02-20",
         "nth_country_to_recognize": 11
+      }
+    ]
+  },
+  "Lebanon": {
+    "country_code": "LB",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -905,6 +1377,18 @@
       }
     ]
   },
+  "Mali": {
+    "country_code": "ML",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Malta": {
     "country_code": "MT",
     "member_of": [
@@ -946,6 +1430,40 @@
       }
     ]
   },
+  "Mauritius": {
+    "country_code": "MU",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Mexico": {
+    "country_code": "MX",
+    "member_of": [
+      "G20",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Moldova": {
+    "country_code": "MD",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Monaco": {
     "country_code": "MC",
     "member_of": [
@@ -956,6 +1474,17 @@
         "does_recognise": true,
         "date_of_recognition": "2008-03-19",
         "nth_country_to_recognize": 29
+      }
+    ]
+  },
+  "Mongolia": {
+    "country_code": "MN",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -973,6 +1502,52 @@
       }
     ]
   },
+  "Morocco": {
+    "country_code": "MA",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Mozambique": {
+    "country_code": "MZ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Myanmar": {
+    "country_code": "MM",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Namibia": {
+    "country_code": "NA",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Nauru": {
     "country_code": "NR",
     "member_of": [
@@ -983,6 +1558,17 @@
         "does_recognise": true,
         "date_of_recognition": "2008-04-23",
         "nth_country_to_recognize": 37
+      }
+    ]
+  },
+  "Nepal": {
+    "country_code": "NP",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1014,6 +1600,17 @@
       }
     ]
   },
+  "Nicaragua": {
+    "country_code": "NI",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Niger": {
     "country_code": "NE",
     "member_of": [
@@ -1025,6 +1622,40 @@
         "does_recognise": true,
         "date_of_recognition": "2011-08-15",
         "nth_country_to_recognize": 79
+      }
+    ]
+  },
+  "Nigeria": {
+    "country_code": "NG",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Niue": {
+    "country_code": "NU",
+    "member_of": [],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2015-06-23",
+        "nth_country_to_recognize": 111
+      }
+    ]
+  },
+  "North Korea": {
+    "country_code": "KP",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1097,6 +1728,17 @@
       }
     ]
   },
+  "Palestine": {
+    "country_code": "PS",
+    "member_of": [
+      "OIC"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Panama": {
     "country_code": "PA",
     "member_of": [
@@ -1110,6 +1752,30 @@
       }
     ]
   },
+  "Papua New Guinea": {
+    "country_code": "PG",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2012-10-03",
+        "nth_country_to_recognize": 92
+      }
+    ]
+  },
+  "Paraguay": {
+    "country_code": "PY",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Peru": {
     "country_code": "PE",
     "member_of": [
@@ -1120,6 +1786,17 @@
         "does_recognise": true,
         "date_of_recognition": "2008-02-22",
         "nth_country_to_recognize": 16
+      }
+    ]
+  },
+  "Philippines": {
+    "country_code": "PH",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1167,6 +1844,54 @@
       }
     ]
   },
+  "Republic of the Congo": {
+    "country_code": "CG",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Romania": {
+    "country_code": "RO",
+    "member_of": [
+      "EU",
+      "NATO",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Russia": {
+    "country_code": "RU",
+    "member_of": [
+      "G20",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Rwanda": {
+    "country_code": "RW",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Saint Kitts and Nevis": {
     "country_code": "KN",
     "member_of": [
@@ -1193,6 +1918,17 @@
       }
     ]
   },
+  "Saint Vincent and the Grenadines": {
+    "country_code": "VC",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Samoa": {
     "country_code": "WS",
     "member_of": [
@@ -1216,6 +1952,19 @@
         "does_recognise": true,
         "date_of_recognition": "2008-05-12",
         "nth_country_to_recognize": 40
+      }
+    ]
+  },
+  "Sao Tome and Principe": {
+    "country_code": "ST",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2012-03-13",
+        "nth_country_to_recognize": 87
       }
     ]
   },
@@ -1248,6 +1997,28 @@
       }
     ]
   },
+  "Serbia": {
+    "country_code": "RS",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Seychelles": {
+    "country_code": "SC",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Sierra Leone": {
     "country_code": "SL",
     "member_of": [
@@ -1272,6 +2043,19 @@
         "does_recognise": true,
         "date_of_recognition": "2016-12-01",
         "nth_country_to_recognize": 113
+      }
+    ]
+  },
+  "Slovakia": {
+    "country_code": "SK",
+    "member_of": [
+      "EU",
+      "NATO",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1317,6 +2101,19 @@
       }
     ]
   },
+  "South Africa": {
+    "country_code": "ZA",
+    "member_of": [
+      "G20",
+      "UN",
+      "BRICS"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "South Korea": {
     "country_code": "KR",
     "member_of": [
@@ -1328,6 +2125,55 @@
         "does_recognise": true,
         "date_of_recognition": "2008-03-28",
         "nth_country_to_recognize": 34
+      }
+    ]
+  },
+  "South Sudan": {
+    "country_code": "SS",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Spain": {
+    "country_code": "ES",
+    "member_of": [
+      "EU",
+      "NATO",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Sri Lanka": {
+    "country_code": "LK",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Sudan": {
+    "country_code": "SD",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2025-04-13",
+        "nth_country_to_recognize": 119
       }
     ]
   },
@@ -1370,6 +2216,32 @@
         "does_recognise": true,
         "date_of_recognition": "2008-02-27",
         "nth_country_to_recognize": 19
+      }
+    ]
+  },
+  "Syria": {
+    "country_code": "SY",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2025-10-29",
+        "nth_country_to_recognize": 120
+      }
+    ]
+  },
+  "Tajikistan": {
+    "country_code": "TJ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1439,6 +2311,29 @@
       }
     ]
   },
+  "Trinidad and Tobago": {
+    "country_code": "TT",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Tunisia": {
+    "country_code": "TN",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Turkey": {
     "country_code": "TR",
     "member_of": [
@@ -1455,6 +2350,18 @@
       }
     ]
   },
+  "Turkmenistan": {
+    "country_code": "TM",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Tuvalu": {
     "country_code": "TV",
     "member_of": [
@@ -1465,6 +2372,29 @@
         "does_recognise": true,
         "date_of_recognition": "2010-11-18",
         "nth_country_to_recognize": 72
+      }
+    ]
+  },
+  "Uganda": {
+    "country_code": "UG",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Ukraine": {
+    "country_code": "UA",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1513,6 +2443,29 @@
       }
     ]
   },
+  "Uruguay": {
+    "country_code": "UY",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Uzbekistan": {
+    "country_code": "UZ",
+    "member_of": [
+      "OIC",
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
   "Vanuatu": {
     "country_code": "VU",
     "member_of": [
@@ -1523,6 +2476,37 @@
         "does_recognise": true,
         "date_of_recognition": "2010-04-28",
         "nth_country_to_recognize": 67
+      }
+    ]
+  },
+  "Vatican City": {
+    "country_code": "VA",
+    "member_of": [],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Venezuela": {
+    "country_code": "VE",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
+  },
+  "Vietnam": {
+    "country_code": "VN",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
       }
     ]
   },
@@ -1540,439 +2524,26 @@
       }
     ]
   },
-  "Comoros": {
-    "country_code": "KM",
-    "member_of": ["OIC", "UN"],
+  "Zambia": {
+    "country_code": "ZM",
+    "member_of": [
+      "UN"
+    ],
     "recognitions": [
       {
-        "does_recognise": true,
-        "date_of_recognition": "2009-05-14",
-        "nth_country_to_recognize": 59
+        "does_recognise": false
       }
     ]
-  },
-  "Central African Republic": {
-    "country_code": "CF",
-    "member_of": ["UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2011-07-22",
-        "nth_country_to_recognize": 77
-      }
-    ]
-  },
-  "Sao Tome and Principe": {
-    "country_code": "ST",
-    "member_of": ["UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2012-03-13",
-        "nth_country_to_recognize": 87
-      }
-    ]
-  },
-  "Papua New Guinea": {
-    "country_code": "PG",
-    "member_of": ["UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2012-10-03",
-        "nth_country_to_recognize": 92
-      }
-    ]
-  },
-  "Grenada": {
-    "country_code": "GD",
-    "member_of": ["UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2013-09-25",
-        "nth_country_to_recognize": 103
-      }
-    ]
-  },
-  "Cook Islands": {
-    "country_code": "CK",
-    "member_of": [],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2015-05-18",
-        "nth_country_to_recognize": 109
-      }
-    ]
-  },
-  "Niue": {
-    "country_code": "NU",
-    "member_of": [],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2015-06-23",
-        "nth_country_to_recognize": 111
-      }
-    ]
-  },
-  "Kenya": {
-    "country_code": "KE",
-    "member_of": ["UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2025-03-26",
-        "nth_country_to_recognize": 118
-      }
-    ]
-  },
-  "Sudan": {
-    "country_code": "SD",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2025-04-13",
-        "nth_country_to_recognize": 119
-      }
-    ]
-  },
-  "Syria": {
-    "country_code": "SY",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [
-      {
-        "does_recognise": true,
-        "date_of_recognition": "2025-10-29",
-        "nth_country_to_recognize": 120
-      }
-    ]
-  },
-  "Russia": {
-    "country_code": "RU",
-    "member_of": ["G20", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "China": {
-    "country_code": "CN",
-    "member_of": ["G20", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "India": {
-    "country_code": "IN",
-    "member_of": ["G20", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Brazil": {
-    "country_code": "BR",
-    "member_of": ["G20", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Mexico": {
-    "country_code": "MX",
-    "member_of": ["G20", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Argentina": {
-    "country_code": "AR",
-    "member_of": ["G20", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "South Africa": {
-    "country_code": "ZA",
-    "member_of": ["G20", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Indonesia": {
-    "country_code": "ID",
-    "member_of": ["G20", "OIC", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Spain": {
-    "country_code": "ES",
-    "member_of": ["EU", "NATO", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Greece": {
-    "country_code": "GR",
-    "member_of": ["EU", "NATO", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Cyprus": {
-    "country_code": "CY",
-    "member_of": ["EU", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Romania": {
-    "country_code": "RO",
-    "member_of": ["EU", "NATO", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Slovakia": {
-    "country_code": "SK",
-    "member_of": ["EU", "NATO", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Serbia": {
-    "country_code": "RS",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Bosnia and Herzegovina": {
-    "country_code": "BA",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Ukraine": {
-    "country_code": "UA",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Belarus": {
-    "country_code": "BY",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Georgia": {
-    "country_code": "GE",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Armenia": {
-    "country_code": "AM",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Azerbaijan": {
-    "country_code": "AZ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Kazakhstan": {
-    "country_code": "KZ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Uzbekistan": {
-    "country_code": "UZ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Turkmenistan": {
-    "country_code": "TM",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Kyrgyzstan": {
-    "country_code": "KG",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Tajikistan": {
-    "country_code": "TJ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Iran": {
-    "country_code": "IR",
-    "member_of": ["OIC", "UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Iraq": {
-    "country_code": "IQ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Lebanon": {
-    "country_code": "LB",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Morocco": {
-    "country_code": "MA",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Algeria": {
-    "country_code": "DZ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Tunisia": {
-    "country_code": "TN",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Nigeria": {
-    "country_code": "NG",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Cameroon": {
-    "country_code": "CM",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Uganda": {
-    "country_code": "UG",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Mozambique": {
-    "country_code": "MZ",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Ethiopia": {
-    "country_code": "ET",
-    "member_of": ["UN", "BRICS"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "South Sudan": {
-    "country_code": "SS",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Democratic Republic of the Congo": {
-    "country_code": "CD",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Angola": {
-    "country_code": "AO",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
   },
   "Zimbabwe": {
     "country_code": "ZW",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Zambia": {
-    "country_code": "ZM",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Botswana": {
-    "country_code": "BW",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Namibia": {
-    "country_code": "NA",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Vietnam": {
-    "country_code": "VN",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "North Korea": {
-    "country_code": "KP",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Laos": {
-    "country_code": "LA",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Cambodia": {
-    "country_code": "KH",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Myanmar": {
-    "country_code": "MM",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Nepal": {
-    "country_code": "NP",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Sri Lanka": {
-    "country_code": "LK",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Philippines": {
-    "country_code": "PH",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Cuba": {
-    "country_code": "CU",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Venezuela": {
-    "country_code": "VE",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Bolivia": {
-    "country_code": "BO",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Nicaragua": {
-    "country_code": "NI",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Ecuador": {
-    "country_code": "EC",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Paraguay": {
-    "country_code": "PY",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Uruguay": {
-    "country_code": "UY",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Chile": {
-    "country_code": "CL",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Jamaica": {
-    "country_code": "JM",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Trinidad and Tobago": {
-    "country_code": "TT",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Guatemala": {
-    "country_code": "GT",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Mongolia": {
-    "country_code": "MN",
-    "member_of": ["UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Mali": {
-    "country_code": "ML",
-    "member_of": ["OIC", "UN"],
-    "recognitions": [{ "does_recognise": false }]
-  },
-  "Palestine": {
-    "country_code": "PS",
-    "member_of": ["OIC"],
-    "recognitions": [{ "does_recognise": false }]
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": false
+      }
+    ]
   }
 }
