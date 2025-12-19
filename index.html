@@ -276,11 +276,13 @@
       });
 
       searchInput.addEventListener('blur', function() {
-        // Restore body positioning
-        document.body.style.position = '';
-        document.body.style.top = '';
-        document.body.style.width = '';
-        window.scrollTo(0, scrollY);
+        // Delay restoration to allow click events on search results to register first
+        setTimeout(function() {
+          document.body.style.position = '';
+          document.body.style.top = '';
+          document.body.style.width = '';
+          window.scrollTo(0, scrollY);
+        }, 100);
       });
     })();
 
