@@ -2558,6 +2558,11 @@ document.addEventListener("DOMContentLoaded", function() {
 
   window.addEventListener('resize', handleResize);
 
+  // Handle iOS Safari dynamic viewport changes (address bar show/hide)
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', handleResize);
+  }
+
   // Initialize search functionality
   function initializeSearch() {
     const searchInput = document.getElementById('country-search');

@@ -6,7 +6,7 @@
   <meta charset="utf-8">
   <meta name="author" content="ionianFury">
   <meta name="description" content="Interactive 3D globe visualization showing which countries recognize Kosovo as an independent state. Explore recognition timeline from 2008 to present.">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=overlays-content">
   <meta name="keywords" content="Kosovo, Kosova, independence, recognition, international relations, map visualization, diplomacy">
   <meta name="robots" content="index,follow">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
@@ -259,6 +259,30 @@
         }, 10);
       }
     }
+
+    // Prevent iOS keyboard from pushing content up
+    (function() {
+      const searchInput = document.getElementById('country-search');
+      if (!searchInput) return;
+
+      let scrollY = 0;
+
+      searchInput.addEventListener('focus', function() {
+        // Store current scroll position and lock body
+        scrollY = window.scrollY;
+        document.body.style.position = 'fixed';
+        document.body.style.top = `-${scrollY}px`;
+        document.body.style.width = '100%';
+      });
+
+      searchInput.addEventListener('blur', function() {
+        // Restore body positioning
+        document.body.style.position = '';
+        document.body.style.top = '';
+        document.body.style.width = '';
+        window.scrollTo(0, scrollY);
+      });
+    })();
 
     function closeMobileSearchOnClickOutside(e) {
       const searchContainer = document.querySelector('.search-container');

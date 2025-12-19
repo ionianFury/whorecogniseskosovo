@@ -49,12 +49,17 @@
       padding: 0;
     }
 
-    body {
+    html, body {
+      height: 100%;
       margin: 0;
+      padding: 0;
+      background: #070B24;
+    }
+
+    body {
       font-family: 'Inter', sans-serif;
       overflow: hidden;
-      background: #070B24; /* Deep space background */
-      color: #e0e0e0; /* Light text */
+      color: #e0e0e0;
       line-height: 1.6;
     }
 
@@ -574,13 +579,15 @@
       }
     }
 
-    /* Map container */
+    /* Map container - position:fixed ensures full viewport coverage on iOS Safari
+       Note: rgba with 0.99 alpha works around iOS 26 Safari bug where
+       fully opaque fixed elements don't cover the entire viewport */
     #map {
-      width: 100vw;
-      height: 100vh;
-      position: relative;
+      position: fixed;
+      inset: 0;
       overflow: hidden;
       z-index: 1;
+      background: rgba(7, 11, 36, 0.99);
     }
 
     /* SVG styles */
