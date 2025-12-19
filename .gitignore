@@ -9,6 +9,10 @@ test-results/
 test-screenshots/
 lighthouse-report*.json
 
+# Test/dev scripts
+test-*.js
+update-data.js
+
 # Editor/IDE
 .vscode/
 .idea/
@@ -24,5 +28,8 @@ Thumbs.db
 *.old
 *.origin
 
-# Other tools
+# AI tools
 .aider*
+.claude/
+CLAUDE.md
+AGENTS.md

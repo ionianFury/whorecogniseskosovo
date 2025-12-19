@@ -1,10 +1,9 @@
 {
   "name": "whorecogniseskosovo",
   "version": "1.0.0",
-  "description": "",
+  "description": "Interactive 3D globe visualization showing which countries recognize Kosovo",
   "main": "main.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
     "minify:js": "terser main.js -c -m -o main.min.js",
     "minify:css": "postcss styles.css -o styles.min.css",
     "build": "npm run minify:js && npm run minify:css",
@@ -12,15 +11,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github-ionianFury:ionianFury/whorecogniseskosovo.git"
+    "url": "https://github.com/ionianFury/whorecogniseskosovo.git"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "keywords": ["kosovo", "recognition", "globe", "d3", "visualization", "map"],
+  "author": "ionianFury",
+  "license": "MIT",
   "type": "commonjs",
-  "dependencies": {
-    "playwright": "^1.57.0"
-  },
   "devDependencies": {
     "cssnano": "^7.1.2",
     "postcss-cli": "^11.0.1",
