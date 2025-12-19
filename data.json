@@ -82,6 +82,19 @@
       }
     ]
   },
+  "Bahamas": {
+    "country_code": "BS",
+    "member_of": [
+      "UN"
+    ],
+    "recognitions": [
+      {
+        "does_recognise": true,
+        "date_of_recognition": "2025-12-19",
+        "nth_country_to_recognize": 121
+      }
+    ]
+  },
   "Bahrain": {
     "country_code": "BH",
     "member_of": [
